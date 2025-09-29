@@ -93,4 +93,4 @@ print(df.head())
 - Columns before:8
 - Colums after:7
 
-Video: link
+Video: https://youtu.be/FaA-okM7ECo
